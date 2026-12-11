@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; overflow: hidden; background: #0b1220; overscroll-behavior: none; }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+input { -webkit-user-select: text; user-select: text; }
+canvas { display: block; }
+
+@keyframes toast-in { from { opacity: 0; transform: translateY(-10px) scale(0.96); } to { opacity: 1; transform: none; } }
+.toast-in { animation: toast-in 0.25s ease-out; }
