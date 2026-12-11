@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react';
-import { game } from './game/game';
-import { useUi } from './ui/useUi';
-import { MainMenu } from './ui/Menu';
-import { Hud, Toasts } from './ui/Hud';
-import { Panels } from './ui/Panels';
+import { game } from './game';
+import { useUi } from './useUi';
+import { MainMenu } from './Menu';
+import { Hud, Toasts } from './Hud';
+import { Panels } from './Panels';
 
 export default function App() {
   const ref = useRef<HTMLCanvasElement>(null);
