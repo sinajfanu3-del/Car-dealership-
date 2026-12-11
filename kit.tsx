@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
-import { condColor, condLabel, fmt } from '../game/data';
+import { condColor, condLabel, fmt } from './data';
 import { useUi } from './useUi';
-import { game } from '../game/game';
+import { game } from './game';
 
 export function Modal({ title, icon, onClose, children, wide = false, footer }: { title: string; icon?: string; onClose?: () => void; children: ReactNode; wide?: boolean; footer?: ReactNode }) {
   return (

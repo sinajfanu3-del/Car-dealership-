@@ -1,5 +1,5 @@
-import { game } from '../game/game';
-import { hasSave } from '../game/data';
+import { game } from './game';
+import { hasSave } from './data';
 import { U, useUi } from './useUi';
 import { Btn, Modal, SettingsPanel, AboutPanel } from './kit';
 

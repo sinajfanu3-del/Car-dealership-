@@ -1,6 +1,6 @@
-import { useStore } from '../game/store';
-import { U, H } from '../game/uiStore';
-import { G } from '../game/data';
+import { useStore } from './store';
+import { U, H } from './uiStore';
+import { G } from './data';
 
 export { U, H, G };
 export const useUi = () => useStore(U);

@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
-import { game } from '../game/game';
-import { fmt, levelOf, levelTitle, levelXp, xpOf, clockStr } from '../game/data';
-import { IS_TOUCH } from '../game/uiStore';
+import { game } from './game';
+import { fmt, levelOf, levelTitle, levelXp, xpOf, clockStr } from './data';
+import { IS_TOUCH } from './uiStore';
 import { useHud, useUi, useGame } from './useUi';
 
 export function Toasts() {

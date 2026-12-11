@@ -1,11 +1,11 @@
 import { useState, useEffect } from 'react';
-import { game } from '../game/game';
+import { game } from './game';
 import {
   MODEL, SHOPS, conditionOf, marketValue, perfectValue, fmt, repairOptions, applyRepairTo, levelOf, levelXp, levelTitle, xpOf, r10,
   PROPS, SHOWROOM_COST, PARKING_COST, GARAGE_COST, PREMIUM_COST, MAX_LVL, GARAGE_DISCOUNT, MAX_CUSTOMERS, TRAFFIC_BY_SHOWROOM,
   CUST_LABEL, clockStr, type OwnedCar, type RepairOpt,
-} from '../game/data';
-import { BUS_STOPS } from '../game/layout';
+} from './data';
+import { BUS_STOPS } from './layout';
 import { U, useUi, useHud, useGame } from './useUi';
 import { Modal, Btn, Coin, CondBar, Stat, SettingsPanel } from './kit';
 
